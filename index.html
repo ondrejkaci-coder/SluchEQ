@@ -6,6 +6,7 @@
   <meta name="description" content="Sluch EQ je bezplatný systémový ekvalizér pro macOS zaměřený na poslech s naslouchadly. Dolaď si zvuk Macu na míru nebo využij databázi profilů pro klasická sluchátka.">
   <meta name="theme-color" content="#f6f7f3">
   <title>Sluch EQ – zvuk Macu na míru pro naslouchadla</title>
+  <link rel="canonical" href="https://ondrejkaci-coder.github.io/SluchEQ/">
   <link rel="alternate" hreflang="cs" href="https://ondrejkaci-coder.github.io/SluchEQ/">
   <link rel="alternate" hreflang="en" href="https://ondrejkaci-coder.github.io/SluchEQ/en/">
   <link rel="icon" href="assets/logo.png">
@@ -18,13 +19,13 @@
       <a class="brand" href="#zacatek"><img src="assets/logo.png" width="32" height="32" alt="">Sluch EQ</a>
       <div class="navlinks"><a href="#naslouchadla">Naslouchadla</a><a href="#audiogram">Audiogram</a><a href="#funkce">Funkce</a><a href="#instalace">Instalace</a><a href="#podpora">Podpora</a></div>
       <div class="nav-actions">
-        <a class="language-switch" href="en/index.html" hreflang="en" lang="en" aria-label="English" title="English"><img src="assets/flag-gb.png" width="24" height="18" alt=""></a>
+        <a class="language-switch" href="en/" hreflang="en" lang="en" aria-label="English" title="English"><img src="assets/flag-gb.png" width="24" height="18" alt=""></a>
         <a class="button button-small" href="https://github.com/ondrejkaci-coder/SluchEQ/releases/download/v1.10.20/SluchEQ-1.10.20-ad-hoc.dmg">Stáhnout</a>
       </div>
     </nav>
   </header>
 
-  <main id="obsah">
+  <main id="obsah" tabindex="-1">
     <section class="hero wrap" id="zacatek" aria-labelledby="titulek">
       <div class="hero-copy">
         <p class="eyebrow">Systémový ekvalizér pro macOS se zaměřením na naslouchadla</p>
@@ -38,8 +39,8 @@
         <p class="meta">Sluch EQ je nezávislý projekt.</p>
       </div>
       <figure class="hero-image">
-        <a href="assets/ekvalizer-1.10.20-cs.png" aria-label="Zobrazit hlavní okno Sluch EQ ve větší velikosti"><img src="assets/ekvalizer-1.10.20-cs.png" width="940" height="798" alt="Hlavní okno Sluch EQ s názvem vlevo, růžovým tlačítkem Podpořit vývoj a měřiči MIC, L a P."></a>
-        <figcaption>Hlavní okno 1.10.20 s režimem Mono a korekcí audiogramu</figcaption>
+        <a class="screenshot-link" href="assets/ekvalizer-1.10.20-cs.png" aria-label="Zobrazit hlavní okno Sluch EQ ve větší velikosti"><img src="assets/ekvalizer-1.10.20-cs.png" width="940" height="798" alt="Hlavní okno Sluch EQ s názvem vlevo, růžovým tlačítkem Podpořit vývoj a měřiči MIC, L a P."></a>
+        <figcaption>Hlavní okno s přepínači Stereo / Mono a A/B pro audiogram, verze 1.10.20</figcaption>
       </figure>
     </section>
 
@@ -48,13 +49,20 @@
         <div>
           <p class="eyebrow">Knihovna naslouchadel</p>
           <h2 id="naslouchadla-title">Poslech na míru.</h2>
-          <p class="intro">Najdi svá naslouchadla v knihovně a vyzkoušej křivku pro neutrální poslech, mírnější výšky nebo méně dunivé basy. Pak si dolaď deset pásem a vyvážení levého a pravého kanálu.</p>
+          <p class="intro">Najdi svá naslouchadla v knihovně a vyber jednu ze tří výchozích křivek. Pak si dolaď deset pásem a vyvážení levého a pravého kanálu.</p>
+          <p>Knihovna zahrnuje i zařízení z veřejného seznamu Apple MFi. Možnost připojení závisí na modelu naslouchadel, Macu, verzi macOS a způsobu streamování.</p>
+          <p class="note">Ekvalizér upravuje přehrávaný zvuk z Macu. Individuální nastavení samotných naslouchadel řeší audiolog.</p>
+        </div>
+        <div class="library-coverage">
           <div class="stats">
             <div><strong>637</strong><span>položek</span></div>
             <div><strong>105</strong><span>značek</span></div>
           </div>
-          <p>Knihovna zahrnuje i zařízení z veřejného seznamu Apple MFi. Možnost připojení závisí na modelu naslouchadel, Macu, verzi macOS a způsobu streamování.</p>
-          <p class="note">Ekvalizér upravuje přehrávaný zvuk z Macu. Individuální nastavení samotných naslouchadel řeší audiolog.</p>
+          <ul class="library-curves">
+            <li>Neutrální hudba</li>
+            <li>Mírnější výšky</li>
+            <li>Méně dunivé basy</li>
+          </ul>
         </div>
       </div>
     </section>
@@ -64,18 +72,18 @@
         <div>
           <p class="eyebrow">Samostatná korekce levého a pravého kanálu</p>
           <h2 id="audiogram-title">Audiogram</h2>
-          <p class="intro">Přepiš prahy sluchu v dB HL ze svého audiogramu nebo je naimportuj z CSV. Sluch EQ vypočítá vlastní korekci pro levý i pravý kanál při poslechu ve stereu. Živé spektrum ukazuje výsledek pro každý kanál zvlášť.</p>
+          <p class="intro">Přepiš prahy sluchu v dB HL ze svého audiogramu nebo je naimportuj z CSV. Pro stereofonní výstup Sluch EQ vypočítá samostatnou korekci pro každé ucho. Živé spektrum ukazuje výsledek pro každý kanál zvlášť.</p>
           <p><strong>A/B</strong> vedle tlačítka <strong>Audiogram…</strong> porovná zvuk s korekcí a bez ní při přibližně srovnatelné hlasitosti. Režim <strong>Mono</strong> vedle Vyvážení sloučí oba kanály před samostatnou korekcí pro každé ucho.</p>
           <p class="note">Korekce je orientační pro zvuk přehrávaný z Macu. Individuální nastavení naslouchadel řeší audiolog.</p>
         </div>
         <figure class="library-image">
-          <img src="assets/audiogram-1.10.20-cs.png" width="648" height="312" alt="Okno Audiogram s ukázkovými prahy sluchu pro levé a pravé ucho, volbou nezávislé korekce a tlačítkem Importovat CSV." loading="lazy">
+          <a class="screenshot-link" href="assets/audiogram-1.10.20-cs.png"><img src="assets/audiogram-1.10.20-cs.png" width="648" height="312" alt="Okno Audiogram s ukázkovými prahy sluchu pro levé a pravé ucho, volbou nezávislé korekce a tlačítkem Importovat CSV." loading="lazy"><span class="screenshot-action">Otevřít snímek v plné velikosti</span></a>
           <figcaption>Ilustrace rozhraní audiogramu s ukázkovými hodnotami</figcaption>
         </figure>
       </div>
     </section>
 
-  <section class="wrap section" id="funkce" aria-labelledby="funkce-title">
+    <section class="wrap section" id="funkce" aria-labelledby="funkce-title">
       <h2 id="funkce-title">Všechno pro tvůj poslech.</h2>
       <div class="features">
         <article class="card level-card">
@@ -84,13 +92,13 @@
         </article>
         <article class="card">
           <h3>Profily sluchátek a reproduktorů</h3>
-          <p>Vedle databáze klasických sluchátek najdeš <strong>1&nbsp;032 profilů podle měření externích reproduktorů</strong> a obecné předvolby pro vestavěné reproduktory Macu. Vlastní korekci můžeš přidat importem TXT.</p>
+          <p>Vedle databáze klasických sluchátek najdeš <strong>1&nbsp;032 profilů z měření externích reproduktorů</strong> a obecné předvolby pro vestavěné reproduktory Macu. Vlastní korekci můžeš přidat importem TXT.</p>
         </article>
         <article class="card hardware-card">
           <h3>Externí zvukovka</h3>
-          <p>Tlačítko <strong>Zvuková karta…</strong> najdeš vedle <strong>Podpořit vývoj</strong>. V panelu uvidíš vzorkovací frekvenci a počet kanálů, pokud je ovladač poskytne. Podle možností ovladače můžeš upravit hlasitost nebo ztlumit výstup.</p>
+          <p>Po výběru externího výstupu najdeš tlačítko <strong>Zvuková karta…</strong> vedle <strong>Podpořit vývoj</strong>. V panelu uvidíš vzorkovací frekvenci a počet kanálů, pokud je ovladač poskytne. Pokud to ovladač umožňuje, můžeš upravit hlasitost nebo ztlumit výstup.</p>
           <figure class="feature-figure">
-            <img src="assets/zvukovka-1.10.20-cs.png" width="544" height="274" alt="Panel Externí zvuková karta s informací o vzorkovací frekvenci a počtu kanálů, posuvníkem hlasitosti a volbou Ztlumit výstup" loading="lazy">
+            <a class="screenshot-link" href="assets/zvukovka-1.10.20-cs.png"><img src="assets/zvukovka-1.10.20-cs.png" width="544" height="274" alt="Panel Externí zvuková karta s informací o vzorkovací frekvenci a počtu kanálů, posuvníkem hlasitosti a volbou Ztlumit výstup" loading="lazy"><span class="screenshot-action">Otevřít snímek v plné velikosti</span></a>
             <figcaption>Ilustrace panelu s příkladem podporované USB zvukovky</figcaption>
           </figure>
         </article>
@@ -101,7 +109,7 @@
           <p>Zapni <strong>Měřit mikrofon</strong>, aby tyrkysový sloupec <strong>MIC</strong> vedle L/P ukazoval úroveň vybraného vstupu. Zvuk mikrofonu se neukládá ani nepřehrává.</p>
           <p>V horní liště klikni na bublinu Sluch EQ. Otevře se nabídka s aktuálním profilem, živým spektrem a volbou <strong>Vypnout ekvalizér</strong>. Pokud je ekvalizér vypnutý, nabídka ukáže volbu <strong>Zapnout ekvalizér</strong>. Živé spektrum zobrazuje levý kanál oranžově a pravý modře.</p>
           <figure class="feature-figure menu-figure">
-            <img src="assets/horni-lista-1.10.20-cs.png" width="286" height="165" alt="Náhled Sluch EQ v horní liště se zkráceným názvem Superlux HD660 PRO (32 Ω) a živým stereo spektrem." loading="lazy">
+            <a class="screenshot-link" href="assets/horni-lista-1.10.20-cs.png"><img src="assets/horni-lista-1.10.20-cs.png" width="286" height="165" alt="Náhled Sluch EQ v horní liště se zkráceným názvem Superlux HD660 PRO (32 Ω) a živým stereo spektrem." loading="lazy"><span class="screenshot-action">Otevřít snímek v plné velikosti</span></a>
             <figcaption>Živé stereo spektrum v náhledu horní lišty</figcaption>
           </figure>
         </article>
@@ -111,7 +119,7 @@
           <p>V Nastavení můžeš vybrat aplikaci pro <strong>Upozornění na zvuk</strong>. Když po pauze obnoví přehrávání, ikona v horní liště se krátce zvýrazní.</p>
           <ul class="languages" aria-label="Jazyky aplikace"><li>Čeština</li><li lang="sk">Slovenčina</li><li lang="en">English</li></ul>
           <figure class="feature-figure">
-            <img src="assets/nastaveni-1.10.20-cs.png" width="640" height="340" alt="Nastavení aplikace a sekce O autorovi s odkazem na fotografické portfolio." loading="lazy">
+            <a class="screenshot-link" href="assets/nastaveni-1.10.20-cs.png"><img src="assets/nastaveni-1.10.20-cs.png" width="640" height="340" alt="Nastavení aplikace a sekce O autorovi s odkazem na fotografické portfolio." loading="lazy"><span class="screenshot-action">Otevřít snímek v plné velikosti</span></a>
           </figure>
         </article>
       </div>

@@ -2,6 +2,8 @@
 
 Systémový ekvalizér pro macOS 14.2 a novější na počítačích s čipy Apple Silicon i Intel. Sluch EQ je nezávislý projekt.
 
+[Web a ukázky](https://ondrejkaci-coder.github.io/SluchEQ/) · [English website](https://ondrejkaci-coder.github.io/SluchEQ/en/) · [Stáhnout pro macOS](https://github.com/ondrejkaci-coder/SluchEQ/releases/latest)
+
 ![Hlavní okno Sluch EQ s přepínači audiogramu A/B a Stereo / Mono a měřiči MIC, L a P.](./assets/ekvalizer-1.10.20-cs.png)
 
 Po zapnutí ekvalizéru povol záznam systémového zvuku, pokud se tě macOS zeptá. Barevná křivka znázorňuje odezvu filtrů a čte se proti levé ose v dB. Živé spektrum používá vlastní měřítko a u přehrávaného výstupu zobrazuje levý kanál oranžově a pravý modře, také při zapnuté korekci podle audiogramu. V nabídce Sluch EQ v horní liště najdeš stejný stereofonní graf v menším formátu a název vybraného profilu. V horní liště zobrazuje Sluch EQ logo a stavový indikátor. Vypínač ekvalizéru je v rozbalené nabídce.
@@ -26,7 +28,7 @@ Po zapnutí ekvalizéru povol záznam systémového zvuku, pokud se tě macOS ze
 
 ## Reproduktory a externí zvukové karty
 
-- Knihovna má vlastní kategorii **Reproduktory**. Pro integrované reproduktory Macu obsahuje orientační předvolby. Celkem 1 032 měřených profilů externích modelů a jejich zdroje jsou v Resources/SpeakerProfiles.json. Zdrojová měření, autoři a podmínky jsou v Resources/SpeakerProfiles-LICENSE.txt.
+- Knihovna má vlastní kategorii **Reproduktory**. Pro integrované reproduktory Macu obsahuje orientační předvolby. Knihovna obsahuje 1 032 profilů externích modelů založených na měřeních. Zdroje a podmínky jsou v [přehledu dat třetích stran](./THIRD_PARTY_NOTICES.md).
 - U externího výstupu se vedle **Podpořit vývoj** zobrazí tlačítko **Zvuková karta…**. Ukáže výrobce, vzorkovací frekvenci a počet kanálů, pokud je ovladač poskytne. Hlasitost a ztlumení jsou dostupné, pokud je karta zpřístupňuje přes Core Audio.
 - **Vyrovnat hlasitost** reaguje rychleji a dokáže více zesílit tišší pasáže i více utlumit hlasité. Nastavení se pamatuje pro každý výstup a omezovač chrání výstup před digitálním přebuzením. Různé nahrávky se přibližují společné cílové hlasitosti.
 
@@ -62,7 +64,7 @@ Hz,L_dBHL,P_dBHL
 
 ## Instalace na macOS
 
-Aplikace vyžaduje macOS 14.2 nebo novější. Universal sestavení funguje na Apple Silicon i Intelu.
+Aplikace vyžaduje macOS 14.2 nebo novější. Univerzální sestavení funguje na Macích s čipy Apple Silicon i s procesory Intel.
 
 ### Homebrew
 
