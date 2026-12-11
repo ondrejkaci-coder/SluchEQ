@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sluch EQ is a free system-wide equalizer for macOS designed with hearing-aid users in mind. Tailor your Mac audio and explore profiles for conventional headphones.">
+  <meta name="theme-color" content="#f6f7f3">
+  <title>Sluch EQ – Mac audio tailored for hearing aids</title>
+  <link rel="alternate" hreflang="cs" href="https://ondrejkaci-coder.github.io/SluchEQ/">
+  <link rel="alternate" hreflang="en" href="https://ondrejkaci-coder.github.io/SluchEQ/en/">
+  <link rel="icon" href="../assets/logo.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <a class="skip" href="#obsah">Skip to content</a>
+  <header class="top">
+    <nav class="wrap nav" aria-label="Main navigation">
+      <a class="brand" href="#zacatek"><img src="../assets/logo.png" width="32" height="32" alt="">Sluch EQ</a>
+      <div class="navlinks"><a href="#naslouchadla">Hearing aids</a><a href="#audiogram">Audiogram</a><a href="#funkce">Features</a><a href="#instalace">Install</a><a href="#podpora">Support</a></div>
+      <div class="nav-actions">
+        <a class="language-switch" href="../index.html" hreflang="cs" lang="cs" aria-label="Čeština" title="Čeština"><img src="../assets/flag-cz.png" width="24" height="18" alt=""></a>
+        <a class="button button-small" href="https://github.com/ondrejkaci-coder/SluchEQ/releases/download/v1.10.20/SluchEQ-1.10.20-ad-hoc.dmg">Download</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="obsah">
+    <section class="hero wrap" id="zacatek" aria-labelledby="titulek">
+      <div class="hero-copy">
+        <p class="eyebrow">System-wide Mac equalizer designed for hearing aids</p>
+        <h1 id="titulek">Sound, <em>your way.</em></h1>
+        <p class="intro">Use hearing aids? Tailor music and other Mac audio to your hearing and your devices. Sluch EQ remembers your settings for each output.</p>
+        <div class="actions">
+          <a class="button" href="https://github.com/ondrejkaci-coder/SluchEQ/releases/download/v1.10.20/SluchEQ-1.10.20-ad-hoc.dmg">Download DMG <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="https://github.com/ondrejkaci-coder/SluchEQ">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="meta">Free · Version 1.10.20 · macOS 14.2 or later <br>Apple silicon and Intel</p>
+        <p class="meta">Sluch EQ is an independent project.</p>
+      </div>
+      <figure class="hero-image">
+        <a href="../assets/ekvalizer-1.10.20-en.png" aria-label="View the Sluch EQ main window at full size"><img src="../assets/ekvalizer-1.10.20-en.png" width="940" height="798" alt="Sluch EQ main window with the title on the left, a pink Support development button and MIC, L and R meters."></a>
+        <figcaption>Version 1.10.20 main window with Mono and audiogram correction</figcaption>
+      </figure>
+    </section>
+
+    <section class="wrap section" id="naslouchadla" aria-labelledby="naslouchadla-title">
+      <div class="hearing">
+        <div>
+          <p class="eyebrow">Hearing-aid library</p>
+          <h2 id="naslouchadla-title">Listening tailored to you.</h2>
+          <p class="intro">Find your hearing aids in the library and try a neutral curve, softer treble or less boomy bass. Then fine-tune the ten bands and left/right balance.</p>
+          <div class="stats">
+            <div><strong>637</strong><span>entries</span></div>
+            <div><strong>105</strong><span>brands</span></div>
+          </div>
+          <p>The library includes devices from Apple’s public MFi hearing-aid list. Connectivity depends on your hearing aids, Mac, macOS version and how you stream audio.</p>
+          <p class="note">Sluch EQ adjusts audio played by your Mac. An audiologist can fit and adjust your hearing aids.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="audiogram" aria-labelledby="audiogram-title">
+      <div class="hearing audiogram">
+        <div>
+          <p class="eyebrow">Independent left and right correction</p>
+          <h2 id="audiogram-title">Audiogram</h2>
+          <p class="intro">Enter the hearing thresholds from your audiogram in dB HL or import them from a CSV file. Sluch EQ calculates a separate correction for each stereo channel. The live spectrum shows the resulting output for each channel.</p>
+          <p><strong>A/B</strong> next to <strong>Audiogram…</strong> compares corrected and uncorrected audio at approximately the same volume. <strong>Mono</strong> next to Balance combines both channels before applying separate correction to each ear.</p>
+          <p class="note">The correction is a starting point for Mac playback. An audiologist can fit and adjust your hearing aids.</p>
+        </div>
+        <figure class="library-image">
+          <img src="../assets/audiogram-1.10.20-en.png" width="648" height="312" alt="Audiogram window with sample left and right hearing thresholds, an independent correction option, and an Import CSV button." loading="lazy">
+          <figcaption>Illustration of the audiogram window with sample values</figcaption>
+        </figure>
+      </div>
+    </section>
+
+  <section class="wrap section" id="funkce" aria-labelledby="funkce-title">
+      <h2 id="funkce-title">More ways to tune your sound.</h2>
+      <div class="features">
+        <article class="card level-card">
+          <h3>Level volume</h3>
+          <p>Volume leveling smooths out loud and quiet passages across YouTube, VLC, Apple Music and other apps. An output limiter controls peaks, and your preference is saved for each output.</p>
+        </article>
+        <article class="card">
+          <h3>Headphone and speaker profiles</h3>
+          <p>Alongside headphone profiles, the library includes <strong>1,032 profiles based on external speaker measurements</strong> and general presets for built-in Mac speakers. You can import your own correction from a TXT file.</p>
+        </article>
+        <article class="card hardware-card">
+          <h3>External audio interface</h3>
+          <p>Open <strong>Audio interface…</strong> next to <strong>Support development</strong>. The panel shows the sample rate and channel count when the driver reports them. If supported by the driver, you can also adjust the hardware volume or mute the output.</p>
+          <figure class="feature-figure">
+            <img src="../assets/zvukovka-1.10.20-en.png" width="544" height="274" alt="External audio interface panel showing sample rate, channel count, a volume slider and a mute option" loading="lazy">
+            <figcaption>Illustration of the controls for a supported USB audio interface</figcaption>
+          </figure>
+        </article>
+        <article class="card">
+          <h3>Settings for each output</h3>
+          <p>Switch between hearing aids, headphones and speakers, and Sluch EQ restores the last profile and settings for that output.</p>
+          <p>Muting the microphone changes the selected input icon to the same pink as the Cut label and dims the input volume slider. The menu bar preview shortens technical suffixes in imported profile names.</p>
+          <p>Turn on <strong>Measure microphone</strong> to see the selected input level in the turquoise <strong>MIC</strong> meter next to the left and right output meters. Microphone audio is neither saved nor played back.</p>
+          <p>Open Sluch EQ from the macOS menu bar to see the current profile, live spectrum and the option to turn the equalizer on or off. The live spectrum shows the left channel in orange and the right channel in blue.</p>
+          <figure class="feature-figure menu-figure">
+            <img src="../assets/horni-lista-1.10.20-en.png" width="286" height="165" alt="Sluch EQ menu bar preview showing the shortened profile name Superlux HD660 PRO (32 Ω) and live stereo spectrum." loading="lazy">
+            <figcaption>Live stereo spectrum in the menu bar preview</figcaption>
+          </figure>
+        </article>
+        <article class="card">
+          <h3>Three languages</h3>
+          <p>The entire app is available in Czech, Slovak and English. Choose your language in the app settings.</p>
+          <p>Choose an app under <strong>Sound alerts</strong> in Settings. When it resumes playback after a pause, the menu bar icon briefly lights up.</p>
+          <ul class="languages" aria-label="App languages"><li>Czech</li><li>Slovak</li><li>English</li></ul>
+          <figure class="feature-figure">
+            <img src="../assets/nastaveni-1.10.20-en.png" width="640" height="340" alt="Settings and the About the author section with a link to the photography portfolio." loading="lazy">
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" id="instalace" aria-labelledby="instalace-title">
+      <div class="install">
+        <div>
+          <p class="eyebrow">macOS 14.2 or later</p>
+          <h2 id="instalace-title">Install on your Mac.</h2>
+          <a class="button" href="https://github.com/ondrejkaci-coder/SluchEQ/releases/download/v1.10.20/SluchEQ-1.10.20-ad-hoc.dmg">Download DMG <span aria-hidden="true">↓</span></a>
+          <p><a class="text-link" href="https://github.com/ondrejkaci-coder/SluchEQ/releases/tag/v1.10.20">Release and checksums <span aria-hidden="true">↗</span></a></p>
+        </div>
+        <div>
+          <ol class="steps">
+            <li>Download and open the DMG, then drag <strong>Sluch EQ</strong> to the <strong>Applications</strong> folder.</li>
+            <li>Open Sluch EQ from <strong>Applications</strong>. When you enable the equalizer, allow system audio recording if macOS asks.</li>
+          </ol>
+          <div class="notice">
+            <h3>If macOS blocks the first launch</h3>
+            <p>Sluch EQ 1.10.20 is ad hoc signed and has yet to be notarized by Apple. After trying to open the app, dismiss the alert. Go to <strong>System Settings → Privacy &amp; Security</strong>, scroll down and click <strong>Open Anyway</strong> next to Sluch EQ. Confirm to open the app.</p>
+          </div>
+          <details>
+            <summary>Install with Homebrew</summary>
+            <p>If you use Homebrew, run this in Terminal.</p>
+            <pre><code>brew install --cask ondrejkaci-coder/tap/sluch-eq</code></pre>
+            <p>The first launch may still require approval in System Settings.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="podpora" aria-labelledby="podpora-title">
+      <div class="support">
+        <div>
+          <p class="eyebrow">Ondřej Kači · Creator of Sluch EQ</p>
+          <h2 id="podpora-title">Support development.</h2>
+          <p>Sluch EQ is free. If it helps you, you can contribute to its development.</p>
+        </div>
+        <div class="support-payments">
+          <section class="support-payment support-domestic" aria-labelledby="podpora-cz-title">
+            <div>
+              <h3 id="podpora-cz-title">Czech bank transfer</h3>
+              <p>Scan the QR code in a Czech banking app and choose an amount in CZK.</p>
+              <dl class="payment-details"><dt>Account number</dt><dd class="account">1137769018/3030</dd></dl>
+            </div>
+            <img src="../assets/podpora-qr.png" width="328" height="328" alt="CZK payment QR code for the Czech account" loading="lazy">
+          </section>
+          <section class="support-payment" aria-labelledby="podpora-iban-title">
+            <h3 id="podpora-iban-title">International bank transfer</h3>
+            <p>Use the IBAN for transfers from abroad.</p>
+            <dl class="payment-details">
+              <dt>Account holder</dt><dd>Ondřej Kači</dd>
+              <dt>IBAN</dt><dd class="account">CZ24 3030 0000 0011 3776 9018</dd>
+            </dl>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <a class="brand" href="#zacatek"><img src="../assets/logo.png" width="26" height="26" alt="">Sluch EQ</a>
+    <a href="https://github.com/ondrejkaci-coder/SluchEQ">Project on GitHub <span aria-hidden="true">↗</span></a>
+    <a href="../LICENSE">Terms of use</a>
+  </footer>
+</body>
+</html>
