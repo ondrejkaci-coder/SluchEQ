@@ -6,6 +6,7 @@
   <meta name="description" content="Sluch EQ is a free system-wide equalizer for macOS designed with hearing-aid users in mind. Tailor your Mac audio and explore profiles for conventional headphones.">
   <meta name="theme-color" content="#f6f7f3">
   <title>Sluch EQ – Mac audio tailored for hearing aids</title>
+  <link rel="canonical" href="https://ondrejkaci-coder.github.io/SluchEQ/en/">
   <link rel="alternate" hreflang="cs" href="https://ondrejkaci-coder.github.io/SluchEQ/">
   <link rel="alternate" hreflang="en" href="https://ondrejkaci-coder.github.io/SluchEQ/en/">
   <link rel="icon" href="../assets/logo.png">
@@ -18,13 +19,13 @@
       <a class="brand" href="#zacatek"><img src="../assets/logo.png" width="32" height="32" alt="">Sluch EQ</a>
       <div class="navlinks"><a href="#naslouchadla">Hearing aids</a><a href="#audiogram">Audiogram</a><a href="#funkce">Features</a><a href="#instalace">Install</a><a href="#podpora">Support</a></div>
       <div class="nav-actions">
-        <a class="language-switch" href="../index.html" hreflang="cs" lang="cs" aria-label="Čeština" title="Čeština"><img src="../assets/flag-cz.png" width="24" height="18" alt=""></a>
+        <a class="language-switch" href="../" hreflang="cs" lang="cs" aria-label="Čeština" title="Čeština"><img src="../assets/flag-cz.png" width="24" height="18" alt=""></a>
         <a class="button button-small" href="https://github.com/ondrejkaci-coder/SluchEQ/releases/download/v1.10.20/SluchEQ-1.10.20-ad-hoc.dmg">Download</a>
       </div>
     </nav>
   </header>
 
-  <main id="obsah">
+  <main id="obsah" tabindex="-1">
     <section class="hero wrap" id="zacatek" aria-labelledby="titulek">
       <div class="hero-copy">
         <p class="eyebrow">System-wide Mac equalizer designed for hearing aids</p>
@@ -38,8 +39,8 @@
         <p class="meta">Sluch EQ is an independent project.</p>
       </div>
       <figure class="hero-image">
-        <a href="../assets/ekvalizer-1.10.20-en.png" aria-label="View the Sluch EQ main window at full size"><img src="../assets/ekvalizer-1.10.20-en.png" width="940" height="798" alt="Sluch EQ main window with the title on the left, a pink Support development button and MIC, L and R meters."></a>
-        <figcaption>Version 1.10.20 main window with Mono and audiogram correction</figcaption>
+        <a class="screenshot-link" href="../assets/ekvalizer-1.10.20-en.png" aria-label="View the Sluch EQ main window at full size"><img src="../assets/ekvalizer-1.10.20-en.png" width="940" height="798" alt="Sluch EQ main window with the title on the left, a pink Support development button and MIC, L and R meters."></a>
+        <figcaption>Version 1.10.20 main window showing the Stereo / Mono and audiogram A/B controls</figcaption>
       </figure>
     </section>
 
@@ -48,13 +49,20 @@
         <div>
           <p class="eyebrow">Hearing-aid library</p>
           <h2 id="naslouchadla-title">Listening tailored to you.</h2>
-          <p class="intro">Find your hearing aids in the library and try a neutral curve, softer treble or less boomy bass. Then fine-tune the ten bands and left/right balance.</p>
+          <p class="intro">Find your hearing aids in the library and pick one of three starting curves. Then fine-tune the ten bands and left/right balance.</p>
+          <p>The library includes devices from Apple’s public MFi hearing-aid list. Connectivity depends on your hearing aids, Mac, macOS version and how you stream audio.</p>
+          <p class="note">Sluch EQ adjusts audio played by your Mac. An audiologist can fit and adjust your hearing aids.</p>
+        </div>
+        <div class="library-coverage">
           <div class="stats">
             <div><strong>637</strong><span>entries</span></div>
             <div><strong>105</strong><span>brands</span></div>
           </div>
-          <p>The library includes devices from Apple’s public MFi hearing-aid list. Connectivity depends on your hearing aids, Mac, macOS version and how you stream audio.</p>
-          <p class="note">Sluch EQ adjusts audio played by your Mac. An audiologist can fit and adjust your hearing aids.</p>
+          <ul class="library-curves">
+            <li>Neutral music</li>
+            <li>Softer treble</li>
+            <li>Less boomy bass</li>
+          </ul>
         </div>
       </div>
     </section>
@@ -69,13 +77,13 @@
           <p class="note">The correction is a starting point for Mac playback. An audiologist can fit and adjust your hearing aids.</p>
         </div>
         <figure class="library-image">
-          <img src="../assets/audiogram-1.10.20-en.png" width="648" height="312" alt="Audiogram window with sample left and right hearing thresholds, an independent correction option, and an Import CSV button." loading="lazy">
+          <a class="screenshot-link" href="../assets/audiogram-1.10.20-en.png"><img src="../assets/audiogram-1.10.20-en.png" width="648" height="312" alt="Audiogram window with sample left and right hearing thresholds, an independent correction option, and an Import CSV button." loading="lazy"><span class="screenshot-action">Open full-size screenshot</span></a>
           <figcaption>Illustration of the audiogram window with sample values</figcaption>
         </figure>
       </div>
     </section>
 
-  <section class="wrap section" id="funkce" aria-labelledby="funkce-title">
+    <section class="wrap section" id="funkce" aria-labelledby="funkce-title">
       <h2 id="funkce-title">More ways to tune your sound.</h2>
       <div class="features">
         <article class="card level-card">
@@ -88,9 +96,9 @@
         </article>
         <article class="card hardware-card">
           <h3>External audio interface</h3>
-          <p>Open <strong>Audio interface…</strong> next to <strong>Support development</strong>. The panel shows the sample rate and channel count when the driver reports them. If supported by the driver, you can also adjust the hardware volume or mute the output.</p>
+          <p>When an external output is selected, open <strong>Audio interface…</strong> next to <strong>Support development</strong>. The panel shows the sample rate and channel count when the driver reports them. If supported by the driver, you can also adjust the hardware volume or mute the output.</p>
           <figure class="feature-figure">
-            <img src="../assets/zvukovka-1.10.20-en.png" width="544" height="274" alt="External audio interface panel showing sample rate, channel count, a volume slider and a mute option" loading="lazy">
+            <a class="screenshot-link" href="../assets/zvukovka-1.10.20-en.png"><img src="../assets/zvukovka-1.10.20-en.png" width="544" height="274" alt="External audio interface panel showing sample rate, channel count, a volume slider and a mute option" loading="lazy"><span class="screenshot-action">Open full-size screenshot</span></a>
             <figcaption>Illustration of the controls for a supported USB audio interface</figcaption>
           </figure>
         </article>
@@ -101,7 +109,7 @@
           <p>Turn on <strong>Measure microphone</strong> to see the selected input level in the turquoise <strong>MIC</strong> meter next to the left and right output meters. Microphone audio is neither saved nor played back.</p>
           <p>Open Sluch EQ from the macOS menu bar to see the current profile, live spectrum and the option to turn the equalizer on or off. The live spectrum shows the left channel in orange and the right channel in blue.</p>
           <figure class="feature-figure menu-figure">
-            <img src="../assets/horni-lista-1.10.20-en.png" width="286" height="165" alt="Sluch EQ menu bar preview showing the shortened profile name Superlux HD660 PRO (32 Ω) and live stereo spectrum." loading="lazy">
+            <a class="screenshot-link" href="../assets/horni-lista-1.10.20-en.png"><img src="../assets/horni-lista-1.10.20-en.png" width="286" height="165" alt="Sluch EQ menu bar preview showing the shortened profile name Superlux HD660 PRO (32 Ω) and live stereo spectrum." loading="lazy"><span class="screenshot-action">Open full-size screenshot</span></a>
             <figcaption>Live stereo spectrum in the menu bar preview</figcaption>
           </figure>
         </article>
@@ -111,7 +119,7 @@
           <p>Choose an app under <strong>Sound alerts</strong> in Settings. When it resumes playback after a pause, the menu bar icon briefly lights up.</p>
           <ul class="languages" aria-label="App languages"><li>Czech</li><li>Slovak</li><li>English</li></ul>
           <figure class="feature-figure">
-            <img src="../assets/nastaveni-1.10.20-en.png" width="640" height="340" alt="Settings and the About the author section with a link to the photography portfolio." loading="lazy">
+            <a class="screenshot-link" href="../assets/nastaveni-1.10.20-en.png"><img src="../assets/nastaveni-1.10.20-en.png" width="640" height="340" alt="Settings and the About the author section with a link to the photography portfolio." loading="lazy"><span class="screenshot-action">Open full-size screenshot</span></a>
           </figure>
         </article>
       </div>
